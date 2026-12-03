@@ -13,7 +13,7 @@
 
 ## ¿Qué es JFile?
 
-**JFile** es una aplicación nativa para Android que empaqueta cualquier carpeta de tu dispositivo en un único archivo `.jf` (formato JSON). 
+**JFile** es una aplicación nativa para Android que empaqueta cualquier carpeta de tu dispositivo en un único archivo `.json`. 
 
 Nació de una necesidad real: las Inteligencias Artificiales (como ChatGPT, Claude o Gemini) **no pueden leer archivos `.zip` o `.rar`**, pero procesan texto JSON a la perfección. JFile resuelve ese puente de forma rápida, local y sin depender de internet.
 
@@ -23,7 +23,7 @@ Nació de una necesidad real: las Inteligencias Artificiales (como ChatGPT, Clau
 
 | Característica | JFile (Android) | Scripts de PC (Python/Node) | Archivos .ZIP / .RAR |
 | :--- | :---: | :---: | :---: |
-| **Compatibilidad con IAs** | Total (JSON puro) | ✅ Sí | Nula |
+| **Compatibilidad con IAs** | Total (JSON puro) | Sí | Nula |
 | **Diseñado para Móvil** | Nativo | No | No |
 | **Modo Numerado** |  Sí | Depende del script | No |
 | **Filtros automáticos** | Ignora `build/`, `.git/` | Depende del script | No |
